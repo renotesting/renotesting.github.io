@@ -36,14 +36,14 @@ Copy `.env.example` to `.env` for local builds. For the live site, open the repo
 
 Everything here is visible to visitors in the built site, so never put a password or secret key in these settings.
 
-| Variable | What it does | Example |
-|----------|--------------|---------|
-| `PUBLIC_FORMSPREE_FORM_ID` | Formspree form ID, the part after `/f/` in the form endpoint. Empty shows social links instead of the contact form | `xyzabcd` |
-| `PUBLIC_RECAPTCHA_SITE_KEY` | Google reCAPTCHA v2 checkbox **site** key, shown on the contact form. The secret key goes only in Formspree. Leave empty if reCAPTCHA is off for the form | `6Lc...` |
-| `PUBLIC_NEWSLETTER_FORM_URL` | Brevo hosted signup form link, `https://` only. Empty shows "signup opens soon" | `https://xxxx.sibforms.com/serve/...` |
-| `PUBLIC_WHATSAPP_NUMBER` | WhatsApp number with country code, digits only. Empty hides the chat button | `1403xxxxxxx` |
-| `PUBLIC_GTM_ID` | Optional Google Tag Manager ID | `GTM-XXXX` |
-| `PUBLIC_GA_ID` | Optional Google Analytics ID | `G-XXXX` |
+| Variable                     | What it does                                                                                                                                              | Example                               |
+| ---------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------- |
+| `PUBLIC_FORMSPREE_FORM_ID`   | Formspree form ID, the part after `/f/` in the form endpoint. Empty shows social links instead of the contact form                                        | `xyzabcd`                             |
+| `PUBLIC_RECAPTCHA_SITE_KEY`  | Google reCAPTCHA v2 checkbox **site** key, shown on the contact form. The secret key goes only in Formspree. Leave empty if reCAPTCHA is off for the form | `6Lc...`                              |
+| `PUBLIC_NEWSLETTER_FORM_URL` | Brevo hosted signup form link, `https://` only. Empty shows "signup opens soon"                                                                           | `https://xxxx.sibforms.com/serve/...` |
+| `PUBLIC_WHATSAPP_NUMBER`     | WhatsApp number with country code, digits only. Empty hides the chat button                                                                               | `1403xxxxxxx`                         |
+| `PUBLIC_GTM_ID`              | Optional Google Tag Manager ID                                                                                                                            | `GTM-XXXX`                            |
+| `PUBLIC_GA_ID`               | Optional Google Analytics ID                                                                                                                              | `G-XXXX`                              |
 
 ### Setting up Formspree
 
@@ -99,11 +99,11 @@ The domain comes from the **Custom domain** box in **Settings → Pages**, which
 
 DNS is at GoDaddy (name servers `ns43`/`ns44.domaincontrol.com`):
 
-| Name | Type | Value |
-|------|------|-------|
-| `www` | CNAME | `renotesting.github.io` |
-| `@` | A | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153` |
-| `@` | AAAA | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` |
+| Name  | Type  | Value                                                                                      |
+| ----- | ----- | ------------------------------------------------------------------------------------------ |
+| `www` | CNAME | `renotesting.github.io`                                                                    |
+| `@`   | A     | `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`                 |
+| `@`   | AAAA  | `2606:50c0:8000::153`, `2606:50c0:8001::153`, `2606:50c0:8002::153`, `2606:50c0:8003::153` |
 
 GitHub redirects the bare `renofitness.ca` to `www`. Don't turn GoDaddy's domain forwarding back on: it replaces the `@` records, and GitHub then reports "renofitness.ca is improperly configured" (`NotServedByPagesError`). Leave the Brevo (`brevo-code`, DKIM, DMARC) and `google-site-verification` records in place.
 
