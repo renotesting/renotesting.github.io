@@ -24,6 +24,8 @@ paths:
 
 ## SEO
 - Each page passes its own `<title>` and meta description to `BaseLayout`.
+- Link to pages with a trailing slash (`/contact/`, not `/contact`). GitHub Pages redirects the bare form, and `/blog` and `/generator` land on the old noindex redirect pages in `static/`, so Google sees those links as redirects.
+- A new indexable page goes in the list in `src/pages/sitemap.xml.js`; noindex pages stay out.
 - Use semantic HTML (`<nav>`, `<main>`, `<footer>`, proper heading hierarchy).
 - Preserve Open Graph/social tags from the original `index.html`.
 

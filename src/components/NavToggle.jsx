@@ -25,9 +25,9 @@ export default function NavToggle() {
         <a href="/#about">About</a>
         <a href="/#testimonials">Testimonials</a>
         <a href="/#services">Services</a>
-        <a href="/blog">Blog</a>
-        <a href="/contact">Contact</a>
-        <a href="/subscribe">Newsletter</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contact/">Contact</a>
+        <a href="/subscribe/">Newsletter</a>
       </div>
     </>
   );
