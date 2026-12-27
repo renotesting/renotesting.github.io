@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navbar from '../components/Navbar.astro';
+import Footer from '../components/Footer.astro';
+---
+
+<BaseLayout
+  title="Privacy | RenoFitness Calgary"
+  description="What renofitness.ca collects when you visit or get in touch, and how to ask about it."
+>
+  <Navbar slot="header" />
+  <div class="page-hero">
+    <h1>Privacy notice</h1>
+    <p>Last updated December 26, 2026</p>
+  </div>
+  <article class="blog-article">
+    <p>This website is run by Reno Studio Inc. (Reno Fitness) in Calgary, Alberta. This notice explains what we collect here and why.</p>
+
+    <h2>When you visit</h2>
+    <p>We use Google Analytics to see how many people visit and which pages they read. It uses cookies and collects details such as the pages you view, your type of device and browser, and your approximate location. Google explains <a href="https://policies.google.com/technologies/partner-sites">how it uses information from sites that use its services</a>. To opt out, you can block cookies in your browser or install <a href="https://support.google.com/analytics/answer/181881">Google's Analytics opt-out add-on</a>.</p>
+    <p>Our pages also load fonts from Google, and pages with our contact form use Google reCAPTCHA to stop spam. Google receives technical details such as your IP address when these load.</p>
+
+    <h2>When you contact us</h2>
+    <p>The contact form asks for your name, email, message and how you found us. Your phone number is optional. We use these details to answer you and arrange training. Formspree delivers the form to us. Please leave medical details out of the form. If you message us on WhatsApp, WhatsApp's own privacy policy applies too.</p>
+
+    <h2>When you join the newsletter</h2>
+    <p>We use the details you enter in the signup form to send you training notes and studio updates. Brevo runs the form and sends the emails. Every email has an unsubscribe link.</p>
+
+    <h2>Where your information goes</h2>
+    <p>We don't sell your information. We share it only with the services named here, for the purposes described, or when the law requires it. These services may store or process it outside Canada: Google and Formspree in the United States and other countries, and Brevo in the European Union.</p>
+    <p>We keep your information only as long as we need it for these purposes or to meet legal requirements.</p>
+
+    <h2>Your choices and questions</h2>
+    <p>You can ask to see, correct or delete the information we hold about you, or ask how these services handle it. Reno, the owner, answers privacy questions. Please use the <a href="/contact/">contact form</a>.</p>
+    <p>If you aren't satisfied with our answer, you can contact the Office of the Information and Privacy Commissioner of Alberta.</p>
+  </article>
+  <Footer slot="footer" />
+</BaseLayout>

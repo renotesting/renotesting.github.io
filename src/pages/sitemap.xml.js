@@ -5,7 +5,7 @@
 import { newsletterFormUrl } from '../scripts/newsletter.js';
 
 export function GET({ site }) {
-  const paths = ['/', '/blog/', '/contact/'];
+  const paths = ['/', '/blog/', '/contact/', '/privacy/'];
   // subscribe.astro is noindex until the newsletter form is set up.
   if (newsletterFormUrl) paths.push('/subscribe/');
 
